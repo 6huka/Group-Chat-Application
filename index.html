@@ -1,0 +1,57 @@
+<!--
+Title: index.html
+author: Chuka Nwokike (7934242)
+Course: COMP 3010
+Assignment: 2
+Term: Fall 2025
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>SPA Web Client</title>
+</head>
+
+<body>
+  <h1>Simple Message Board by Chuka</h1>
+  <hr>
+
+  <!-- Status -->
+  <div id="status">
+    <h2 id="info" style="display:inline;">Please Register/Login</h2>
+    <button id="logoutButton" style="display:none;">Logout</button>
+    <hr>
+  </div>
+
+  <!-- Login or Register -->
+  <div id="loginOrRegister">
+    <input id="username" type="text" placeholder="Username"><br>
+    <input id="password" type="password" placeholder="Password"><br>
+    <button id="loginButton">Login</button>
+    <button id="registerButton">Register</button>
+  </div>
+
+  <!-- Post Message -->
+  <div id="postMsg" style="display:none;">
+    <textarea id="msg" rows="3" cols="40" placeholder="Type your message..."></textarea><br>
+    <button id="postButton">Post</button>
+  </div>
+  <hr>
+
+<!-- Messages -->
+<div id="messagesBox" style="display:none;">
+  <h2>Posted Messages</h2>
+  <label><b>Filter: </b>Show the</label>
+  <input id="msgCount" type="number" placeholder="#" min="1" style="width:40px;">
+  <span>most recent messages</span>
+  <button id="applyFilter">Apply Filter</button>
+  <button id="clearFilter">Clear Filter</button>
+  <hr>
+  <div id="messages"></div>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
